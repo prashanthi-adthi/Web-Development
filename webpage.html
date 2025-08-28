@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Basics</title>
+    <style>
+        /* CSS Styling goes here */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .hero-section {
+            background: url('https://images.unsplash.com/photo-1510519138101-570d1dca3d66?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+            color: #fff;
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+
+        .hero-section h1, .hero-section p {
+            position: relative;
+            z-index: 2;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            color: #555;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .link-container {
+            margin: 20px 0;
+        }
+
+        a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        button {
+            display: block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #007BFF;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-section">
+        <h1>Welcome to My Webpage</h1>
+        <p>This page demonstrates basic HTML, CSS, and JavaScript concepts.</p>
+    </div>
+
+    <div class="container">
+        <h2>About This Task</h2>
+        <p>This simple webpage is a starting point for learning web development. It combines three core technologies: **HTML** for structure, **CSS** for styling, and **JavaScript** for interactivity. By completing this task, you'll have a foundational understanding of how these technologies work together.</p>
+
+        <h2>An Example Image</h2>
+        <p>Here is a professional-looking image of a workspace to demonstrate the use of the `<img>` tag.</p>
+        <img src="https://images.unsplash.com/photo-1542435503-956c469947f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1587&q=80" alt="A professional workspace with a laptop and coffee.">
+        
+        <h2>Useful Links</h2>
+        <p>These links will take you to useful resources for learning more about web development.</p>
+        <div class="link-container">
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">Learn HTML</a><br>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">Learn CSS </a><br>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">Learn JavaScript </a>
+        </div>
+
+        <h2>Interactivity with JavaScript</h2>
+        <p>Click the button below to see a JavaScript alert in action.</p>
+        <button id="alertButton">Click Me!</button>
+    </div>
+
+    <script>
+        // JavaScript for interactivity
+        const button = document.getElementById('alertButton');
+        
+        // Add a click event listener to the button
+        button.addEventListener('click', function() {
+            // This function will run when the button is clicked
+            alert('Hello! You successfully triggered the alert!');
+        });
+    </script>
+
+</body>
+</html>
